@@ -3,7 +3,7 @@ name: majia-meeting-svg
 description: "将会议逐字稿或录音转写文本转化为手机端可直接转发的 SVG 会议纪要卡片，并自动转为 PNG 方便分享。产出双方/多方都能用的结构化可视摘要。当用户提供会议录音转写、逐字稿、会议记录并要求生成会议纪要、会议摘要、meeting minutes、会议框架图、SVG 纪要时使用此技能。即使用户只是说「帮我整理一下这个会议」「把这段对话做个纪要」「会议总结一下」，也应触发。"
 license: MIT
 metadata:
-  version: 1.1.12
+  version: 1.1.13
   openclaw:
     homepage: https://github.com/maojiebc/majia-meeting-svg
 ---
@@ -210,6 +210,14 @@ width="100%" style="max-width: 440px;"
 - SVG text 不自动换行——超长必须手动拆成多个 text 元素
 - 特殊字符转义：`&` → `&amp;`，`<` → `&lt;`，`>` → `&gt;`
 - 心算一遍 Y 坐标——任何元素不能重叠
+
+## 📋 版本记录
+
+- **v1.1.13**（2026-07-28）：修复 SkillHub 历史显示名，统一为「会议纪要卡片 · 马甲实战版」；功能、slug 与安装命令不变。
+- **v1.1.12**（2026-07-23）：对外展示名去掉「SVG」技术词前缀，统一品牌标题。
+- **v1.1.11**（2026-05-21）：效果预览换成完整 PNG，并补充功能说明与示例入口。
+
+完整变更历史见 [GitHub Releases](https://github.com/maojiebc/majia-meeting-svg/releases)。
 
 ## 👤 作者 / 联系
 

@@ -1,5 +1,6 @@
 # majia-meeting-svg
 
+[![Skill Version](https://img.shields.io/badge/skill-v1.1.13-blue)](./SKILL.md)
 [![skills.sh](https://skills.sh/b/maojiebc/majia-meeting-svg)](https://skills.sh/maojiebc/majia-meeting-svg)
 
 > **会议纪要卡片 · 马甲实战版**
@@ -53,6 +54,14 @@ git clone https://github.com/maojiebc/majia-meeting-svg.git ~/.claude/skills/maj
 - 时间轴标记关键里程碑
 - 提示条标注风险和关键决定
 - 圆角、留白、手机优先
+
+## 📋 版本记录
+
+- **v1.1.13**（2026-07-28）：修复 SkillHub 历史显示名，统一为「会议纪要卡片 · 马甲实战版」；功能、slug 与安装命令不变。
+- **v1.1.12**（2026-07-23）：对外展示名去掉「SVG」技术词前缀，统一品牌标题。
+- **v1.1.11**（2026-05-21）：效果预览换成完整 PNG，并补充功能说明与示例入口。
+
+完整变更历史见 [GitHub Releases](https://github.com/maojiebc/majia-meeting-svg/releases)。
 
 ## 👤 作者 / 联系
 

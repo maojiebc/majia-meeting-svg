@@ -1,5 +1,6 @@
 # majia-meeting-svg
 
+[![Skill Version](https://img.shields.io/badge/skill-v1.1.13-blue)](./SKILL.md)
 [![skills.sh](https://skills.sh/b/maojiebc/majia-meeting-svg)](https://skills.sh/maojiebc/majia-meeting-svg)
 
 > **会议纪要卡片 · 马甲实战版** (Meeting Card · Majia Real-World Edition)
@@ -55,6 +56,14 @@ The [`references/examples/`](references/examples/) directory contains five sanit
 - Timeline marks key milestones
 - Callouts for risks and key decisions
 - Rounded corners, generous whitespace, phone-first layout
+
+## Version History
+
+- **v1.1.13** (2026-07-28): Corrected the historical SkillHub display name to `会议纪要卡片 · 马甲实战版`; functionality, slug, and install commands are unchanged.
+- **v1.1.12** (2026-07-23): Removed the technical `SVG` prefix from the public display name.
+- **v1.1.11** (2026-05-21): Replaced the cropped preview with the full PNG and improved example guidance.
+
+Full history: [GitHub Releases](https://github.com/maojiebc/majia-meeting-svg/releases).
 
 ## 👤 Author / Contact
 
