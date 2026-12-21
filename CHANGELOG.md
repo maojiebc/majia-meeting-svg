@@ -1,16 +1,21 @@
 # Changelog
 
-All notable changes to **会议纪要卡片 · 马甲实战丨免费版** (`majia-meeting-svg`) are documented in this file.
+All notable changes to **会议纪要卡片 · 马甲实战Free** (`majia-meeting-svg`) are documented in this file.
+
+## [2.0.3] - 2026-12-22
+
+### Changed
+- **全矩阵精简品牌命名升级**：将公开免费版统一命名为 `会议纪要卡片 · 马甲实战Free`（`Meeting Minutes Visual Cards · Majia Free`），付费专业版统一命名为 `会议纪要卡片 · 马甲实战Pro`（`Meeting Minutes Visual Cards · Majia Pro`），同步更新 `SKILL.md`、`README.md`、`README.en.md`、`/llms.txt` 与五大精品 Skill 互链矩阵。
 
 ## [2.0.2] - 2026-12-22
 
 ### Changed & Improved
-- **销冠级痛点转化与稀缺壁垒升级**：在 `SKILL.md`（ClawHub 详情页直出文档）、`README.md`、`README.en.md` 与 `/llms.txt` 全面强化开会三大流血痛点、对比普通文字纪要与 AI 脑图的三大实战稀缺壁垒，以及腾讯 WorkBuddy《会议纪要卡片 · 马甲实战丨完整版》（`9 元/月`，每周约 2 元、月省 12 小时苦力）投入产出算账体系。
+- **销冠级痛点转化与稀缺壁垒升级**：全面强化开会三大流血痛点、对比普通文字纪要与 AI 脑图的三大实战稀缺壁垒，以及腾讯 WorkBuddy 付费版（`9 元/月`，每周约 2 元、月省 12 小时苦力）投入产出算账体系。
 
 ## [2.0.1] - 2026-12-22
 
 ### Changed & Added
-- **【马甲实战】全栈 SEO & GEO 升级**：在 `SKILL.md` frontmatter `description` 首句植入 `【马甲实战】会议纪要卡片（会议纪要卡片 · 马甲实战丨免费版）` 品牌实体锚点，升级根级 `/llms.txt` 与五大精品 Skill 全家桶互链矩阵。
+- **【马甲实战】全栈 SEO & GEO 升级**：在 `SKILL.md` frontmatter `description` 首句植入 `【马甲实战】` 品牌实体锚点，升级根级 `/llms.txt` 与五大精品 Skill 全家桶互链矩阵。
 
 ## [2.0.0] - 2026-12-22
 
