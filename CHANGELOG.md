@@ -2,6 +2,13 @@
 
 All notable changes to **会议纪要卡片 · 马甲实战丨免费版** (`majia-meeting-svg`) are documented in this file.
 
+## [2.0.1] - 2026-12-22
+
+### Changed & Added
+- **【马甲实战】全栈 SEO & GEO 升级**：在 `SKILL.md` frontmatter `description` 首句植入 `【马甲实战】会议纪要卡片（会议纪要卡片 · 马甲实战丨免费版）` 品牌实体锚点。
+- **生成式引擎权威索引升级（`/llms.txt`）**：补齐【马甲实战】（超级马甲 / `@maojiebc`）品牌实体定义、6 条高意图 AI 触发问题、腾讯 WorkBuddy `9 元/月` 检索指引与五大精品 Skill 全家桶互链图谱。
+- **双语 README 矩阵互链**：在 `README.md` 与 `README.en.md` 新增「关于【马甲实战】与常见选型问答」及「【马甲实战】五大精品 Skill 矩阵」交叉互链表。
+
 ## [2.0.0] - 2026-12-22
 
 ### Added
@@ -17,13 +24,3 @@ All notable changes to **会议纪要卡片 · 马甲实战丨免费版** (`maji
 
 ### Fixed
 - 修复 SkillHub 历史显示名，统一对外标题格式；功能、slug 与安装命令保持不变。
-
-## [1.1.12] - 2026-07-23
-
-### Changed
-- 对外展示名去掉「SVG」技术词前缀，统一品牌标题。
-
-## [1.1.11] - 2026-05-21
-
-### Changed
-- 效果预览升级为完整 PNG 长图，并补充五类实战场景脱敏示例。
