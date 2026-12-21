@@ -1,67 +1,80 @@
 # majia-meeting-svg
 
-[![Skill Version](https://img.shields.io/badge/skill-v1.1.13-blue)](./SKILL.md)
+[![Skill Version](https://img.shields.io/badge/skill-v2.0.0-blue)](./SKILL.md)
 [![skills.sh](https://skills.sh/b/maojiebc/majia-meeting-svg)](https://skills.sh/maojiebc/majia-meeting-svg)
 
-> **会议纪要卡片 · 马甲实战版**
+> **会议纪要卡片 · 马甲实战丨免费版**（`v2.0.0` · 零门槛开箱即用）
 
-一个 Claude Code Skill：把会议逐字稿变成一张手机端可直接转发的 SVG 会议纪要卡片，并自动生成 PNG 方便在微信/钉钉/飞书等 IM 中直接发送。
+把冗长杂乱的会议录音转写或逐字稿，一键浓缩成所有参会方 **30 秒扫完就知道“定了什么、谁干什么、什么时候交、卡在哪里”** 的手机竖版 SVG 会议纪要卡片，并自动导出高清 PNG 长图，方便直接发到微信、企业微信、飞书、钉钉群里对齐结论。
 
-## 它做什么
+---
 
-喂入会议录音转写 / 逐字稿，产出一张结构化的 SVG 卡片——色块分模块、checkbox 列待办、时间轴标节奏。所有参会方拿到同一张图，30 秒扫完就知道「定了什么、谁做什么、什么时候」。
+## 🆚 免费版 vs WorkBuddy 完整版（按需选择）
 
-**输入**：多方会议的逐字稿 / 录音转写文本  
-**输出**：SVG 文件 + PNG 图片（2x Retina，自动生成）
+单次开完会想马上出一张清爽的手机长图发群，用当前 **免费版** 就够好；如果你需要带团队跑每周例会、贴周报 PPT 或给高层正式汇报，推荐在腾讯 WorkBuddy 订阅 **完整版**：
 
-## 安装
+| 功能对比 | 会议纪要卡片 · 马甲实战丨免费版（本仓库 · 免费） | 会议纪要卡片 · 马甲实战丨完整版（WorkBuddy 专享 · `¥9/月`） |
+|---|---|---|
+| **会议逐字稿一键提炼（4–7 模块）** | ✅ 自动砍掉闲聊水分，保留关键结论与原话数字 | ✅ 全部包含 |
+| **我方 / 对方分组待办勾选清单** | ✅ 清晰拆分各方行动项与截止时间 | ✅ 支持自定义记住双方团队专属称呼 |
+| **手机竖版长图（`440px` + `2x` 高清导出）** | ✅ 经典深海商务默认配色 + 浏览器一键导出兜底 | ✅ 全部包含 |
+| **4 套高审美商务主题皮肤** | 经典深海默认配色（1 套） | ✅ **4 套任选**：经典深海 / 暖纸编辑部杂志风（长纪要最护眼）/ 瑞士黑白印刷风（架构打印零灰底）/ 高管汇报红金定调风 |
+| **`16:9` 投屏 / 周报 PPT 高管一页纸横图** | — | ✅ 开完会同时出手机转发竖图 + `1280×720`（`2x` 达 `2560×1440`）PPT 横版决策看板 |
+| **跨周例会待办完结与延期状态追踪** | — | ✅ 自动对比上周例会台账与本周逐字稿，醒目标出 `[✓ 已闭环]`（就是上周安排的事已确认干完）、`[⚠ 延期预警·第N周]`、`[★ 本周新增]` |
+| **团队品牌角标记忆** | — | ✅ 自动记住默认皮肤与卡片右上角公司/项目简称角标，不用每次重复交代 |
+
+> 👉 **完整版订阅与使用路径**：**打开腾讯 WorkBuddy → 技能市场 → 搜索 `会议纪要卡片 · 马甲实战丨完整版` 订阅调用**（`¥9/月`，本地纯矢量生成，无任何额外第三方接口调用费）。
+
+---
+
+## 它帮你解决什么问题
+
+日常开会录音转出来的文字动辄上万字，发进群里根本没人看。这个工具帮你在本地一步做成结构化信息卡片：
+- **色块分模块**：把已经敲定的方案、还没谈拢的分歧、执行步骤和时间节点分开摆清楚；
+- **待办带方框**：按“我方”和“对方”分组列出具体谁干什么，发群后大家照单执行；
+- **宁标“待确认”绝不瞎编**：涉及金额、日期、比例的数字严格忠于原稿，没定下来的直接标“待确认”；
+- **自带高清导图**：本地有浏览器时自动出 `2x` 高清 PNG 图片；哪怕在没有任何额外插件的纯环境里，也会交付标准 SVG 矢量图和双击就能下载高清图的网页导出器。
+
+## 安装（免费版）
 
 ```bash
-# GitHub CLI (推荐)
+# GitHub 命令行一键安装（推荐）
 gh skill install maojiebc/majia-meeting-svg
 
-# skills.sh
+# skills.sh 安装
 npx skills add maojiebc/majia-meeting-svg
 
-# 手动克隆
+# 手动克隆到本地技能目录
 git clone https://github.com/maojiebc/majia-meeting-svg.git ~/.claude/skills/majia-meeting-svg
 ```
 
-## 使用
+## 使用方法
 
 ```bash
 /majia-meeting-svg path/to/transcript.txt
-/majia-meeting-svg   # 然后粘贴内容
+/majia-meeting-svg   # 回车后直接粘贴会议转写文字
 ```
 
-## 示例
+## 真实场景示例
 
-[`references/examples/`](references/examples/) 目录下有五个脱敏示例（SVG + PNG），覆盖不同会议场景：
+[`references/examples/`](references/examples/) 目录下附有五个完全脱敏的实战会议卡片示例（含 SVG 源文件与 PNG 效果图）：
 
-| 场景 | 预览 |
-|------|------|
-| **异业合作对齐** — 两个品牌首次合作的资源对齐与分工 | <img src="references/examples/example-cross-brand.png" width="280" /> |
-| **门店活动方案** — 单店促销活动的机制确认与待办 | <img src="references/examples/example-campaign-plan.png" width="280" /> |
-| **CRM开发需求确认** — 品牌方与技术服务商的需求评审 | <img src="references/examples/example-crm-dev-review.png" width="280" /> |
-| **支付核销一体化** — 三方技术对接方案（含技术链路流程图） | <img src="references/examples/example-payment-integration.png" width="280" /> |
-| **省级会员推进** — 总部与分公司的多议题对齐会 | <img src="references/examples/example-regional-ops.png" width="280" /> |
-
-## 视觉特点
-
-- 色块区分模块（红/蓝/绿/橙/紫/灰）
-- 白底卡片 + 清晰的文字层级
-- Checkbox 式待办清单，按责任方分组
-- 时间轴标记关键里程碑
-- 提示条标注风险和关键决定
-- 圆角、留白、手机优先
+| 会议场景 | 效果预览 |
+|---|---|
+| **异业合作对齐** — 两个品牌首次联合活动的资源对齐与分工 | <img src="references/examples/example-cross-brand.png" width="280" /> |
+| **门店活动方案** — 单店促销活动的规则确认与执行待办 | <img src="references/examples/example-campaign-plan.png" width="280" /> |
+| **系统开发需求评审** — 业务方与技术研发团队的需求核对 | <img src="references/examples/example-crm-dev-review.png" width="280" /> |
+| **支付核销打通** — 三方技术对接步骤与排期节点 | <img src="references/examples/example-payment-integration.png" width="280" /> |
+| **区域经营推进会** — 总部与区域团队的多议题工作对齐 | <img src="references/examples/example-regional-ops.png" width="280" /> |
 
 ## 📋 版本记录
 
-- **v1.1.13**（2026-07-28）：修复 SkillHub 历史显示名，统一为「会议纪要卡片 · 马甲实战版」；功能、slug 与安装命令不变。
-- **v1.1.12**（2026-07-23）：对外展示名去掉「SVG」技术词前缀，统一品牌标题。
-- **v1.1.11**（2026-05-21）：效果预览换成完整 PNG，并补充功能说明与示例入口。
+- **最新：v2.0.0**（2026-12-22）：升级为《会议纪要卡片 · 马甲实战丨免费版》标准化 2.0 版本——补齐包内自包含 `references/svg-components.md` 模板，修复 `scripts/svg2png.py` 相对路径调用并新增零依赖浏览器一键高清 PNG 导出兜底，新增与 WorkBuddy《会议纪要卡片 · 马甲实战丨完整版》双版对照说明。
+- **v1.1.13**（2026-07-28）：修复 SkillHub 历史显示名，统一品牌标题格式；功能与安装命令保持兼容。
+- **v1.1.12**（2026-07-23）：对外展示名去掉技术词前缀，统一品牌标题。
+- **v1.1.11**（2026-05-21）：效果预览换成完整高清 PNG，补充五类场景示例入口。
 
-完整变更历史见 [GitHub Releases](https://github.com/maojiebc/majia-meeting-svg/releases)。
+完整变更历史见 [CHANGELOG.md](./CHANGELOG.md) 与 [GitHub Releases](https://github.com/maojiebc/majia-meeting-svg/releases)。
 
 ## 👤 作者 / 联系
 
@@ -74,7 +87,7 @@ git clone https://github.com/maojiebc/majia-meeting-svg.git ~/.claude/skills/maj
 | 📧 Email | [m9224@163.com](mailto:m9224@163.com) |
 | 🐙 GitHub | [github.com/maojiebc](https://github.com/maojiebc) |
 | 🪝 ClawHub | [clawhub.ai/p/maojiebc](https://clawhub.ai/p/maojiebc) |
-| 🐦 X | [@maojiebc](https://x.com/maojiebc) |
+| 🐦 X | [@2majia](https://x.com/2majia) |
 | 📕 小红书 | [超级马甲](https://xhslink.com/m/4fQMJeHHWKC) |
 | 📰 微信公众号 | [超级马甲](https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzY5NzIzODk2NA==#wechat_redirect) |
 

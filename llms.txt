@@ -1,10 +1,12 @@
-# majia-meeting-svg
+# majia-meeting-svg (v2.0.0 · Free Edition)
 
-> Claude Code Skill that converts meeting transcripts into mobile-friendly SVG summary cards with auto PNG export.
+> 会议纪要卡片 · 马甲实战丨免费版 (Meeting Minutes Visual Cards · Majia Free Edition, v2.0.0). Converts multi-party meeting transcripts into a 30-second scannable 440px classic deep-navy portrait SVG summary card with 2x Retina PNG export.
 
-## What it does
+## What it does (v2.0.0 Free Edition)
 
-Takes multi-party meeting transcripts (voice-to-text or verbatim notes) and produces a structured SVG card with color-coded sections, checkbox action items, timeline milestones, and risk callouts. Automatically converts to PNG (2x Retina) for instant sharing via WeChat, DingTalk, Feishu, or any IM.
+Takes multi-party meeting transcripts (voice-to-text or verbatim notes) and produces a structured `440px` mobile-first SVG card with 4–7 distilled modules, grouped Our-Side / Counterparty checkbox action items, milestone timelines, anti-fabrication fact checks, and `2x` Retina PNG export via `scripts/svg2png.py` (with zero-dependency browser one-click PNG exporter fallback).
+
+For 4 business theme skins (`classic-navy`, `editorial-warm`, `swiss-print`, `executive-crimson`), `1280×720` (`16:9`) PPT executive one-pager decision dashboards, cross-week recurring action status tracking, and persistent team brand badges, subscribe to `会议纪要卡片 · 马甲实战丨完整版` in Tencent WorkBuddy (`¥9/month`).
 
 ## Install
 
