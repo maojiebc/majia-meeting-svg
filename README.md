@@ -1,5 +1,7 @@
 # majia-meeting-svg
 
+<p><img src="assets/icon-squircle.svg" alt="会议纪要卡片 · 马甲实战Free" width="80"></p>
+
 [![Skill Version](https://img.shields.io/badge/skill-v2.0.3-blue)](./SKILL.md)
 [![skills.sh](https://skills.sh/b/maojiebc/majia-meeting-svg)](https://skills.sh/maojiebc/majia-meeting-svg)
 

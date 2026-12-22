@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="sqClip"><rect width="512" height="512" rx="114"/></clipPath>
+    <linearGradient id="bgC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F3"/>
+      <stop offset="100%" stop-color="#EFECE4"/>
+    </linearGradient>
+    <filter id="dropC" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1E2028" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#sqClip)">
+    <rect width="512" height="512" fill="url(#bgC)"/>
+    <rect x="402" y="86" width="22" height="22" rx="6" fill="#C94A32"/>
+    
+        <g filter="url(#dropC)">
+          <rect x="156" y="102" width="216" height="284" rx="30" transform="rotate(6 264 244)" fill="#FAD8D0"/>
+          <rect x="128" y="106" width="224" height="296" rx="30" fill="#281B19"/>
+          <rect x="164" y="148" width="152" height="28" rx="14" fill="#C94A32" opacity="0.95"/>
+          <rect x="164" y="206" width="152" height="18" rx="9" fill="#F6F3EC" opacity="0.82"/>
+          <rect x="164" y="244" width="116" height="18" rx="9" fill="#F6F3EC" opacity="0.62"/>
+          <rect x="164" y="282" width="92" height="18" rx="9" fill="#F6F3EC" opacity="0.45"/>
+          <circle cx="348" cy="348" r="62" fill="#C94A32"/>
+          <path d="M 320 348 L 340 368 L 378 328" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+    <rect x="1.5" y="1.5" width="509" height="509" rx="112.5" fill="none" stroke="#DFDBD0" stroke-width="3"/>
+  </g>
+</svg>
